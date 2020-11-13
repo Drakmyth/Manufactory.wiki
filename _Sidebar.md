@@ -1,4 +1,6 @@
-**Ore Processing**
-- [Grinder]()
-- [Ball Mill]()
-- [Spiral Classifier]()
+[[Home]]
+
+Ore Processing
+- [[Grinder]]
+- [[Ball Mill]]
+- [[Spiral Classifier]]
