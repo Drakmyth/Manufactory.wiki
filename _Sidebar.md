@@ -5,3 +5,4 @@ Ore Processing
 - [[Ball Mill]]
 - [[Spiral Classifier]]
 - [[Floatation Separator]]
+- [[Concentrating Dryer]]
