@@ -1,11 +1,13 @@
 [[Home]]
 
-Ore Processing
+[[Ore Processing]]
 - [[Grinder]]
 - [[Ball Mill]]
 - [[Spiral Classifier]]
 - [[Floatation Separator]]
 - [[Concentrating Dryer]]
+
+[[Power Networks]]
 
 Incubating
 - [[Ore Fissures]]
