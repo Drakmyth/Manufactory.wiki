@@ -2,12 +2,12 @@ Upgrade Parts
 ---
 **Grinder Wheels**
 ```
-PART                      TIER EFFECT                                          EFFICIENCY EFFECT
-Wooden Grinder Wheel      Can grind Coal, Nether Quartz, and Nether Gold Ore   None
-Stone Grinder Wheel       Can grind Iron and Lapis Lazuli Ore                  7.5% chance for duplication
-Iron Grinder Wheel        Can grind Gold, Redstone, Diamond, and Emerald Ore   15% chance for duplication
-Diamond Grinder Wheel     Can grind Ancient Debris                             22.5% chance for duplication
-Netherite Grinder Wheel   None                                                 30% chance for duplication
+PART                      TIER EFFECT                                            EFFICIENCY EFFECT
+Wooden Grinder Wheel      Can process Coal, Nether Quartz, and Nether Gold Ore   None
+Stone Grinder Wheel       Can process Iron and Lapis Lazuli Ore                  7.5% chance for duplication
+Iron Grinder Wheel        Can process Gold, Redstone, Diamond, and Emerald Ore   15% chance for duplication
+Diamond Grinder Wheel     Can process Ancient Debris                             22.5% chance for duplication
+Netherite Grinder Wheel   None                                                   30% chance for duplication
 ```
 **Motors**
 ```
