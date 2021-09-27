@@ -3,7 +3,7 @@ Upgrade Parts
 **Milling Balls**
 ```
 PART                     TIER EFFECT                                            EFFICIENCY EFFECT
-Wooden Milling Ball      Can process Coal and Nether Quartz Ore                 6.25% chance to process input per ball, up to max 100% at 1
+Wooden Milling Ball      Can process Coal and Nether Quartz Ore                 6.25% chance to process input per ball, up to max 100% at 16
 Stone Milling Ball       Can process Iron and Lapis Lazuli Ore                  0.84% chance to duplicate per ball, up to max 13.5% at 16
 Iron Milling Ball        Can process Gold, Redstone, Diamond, and Emerald Ore   1.69% chance to duplicate per ball, up to max   27% at 16
 Diamond Milling Ball     Can process Ancient Debris                             2.53% chance to duplicate per ball, up to max 40.5% at 16
