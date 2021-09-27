@@ -1,0 +1,1 @@
+Basically a pickaxe with Silk Touch that only applies to Ores. Allows the Ore Processing chain to be utilized prior to actual Silk Touch being available.
