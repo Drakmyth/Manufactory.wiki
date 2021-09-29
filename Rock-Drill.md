@@ -1,14 +1,15 @@
-Basically a pickaxe with Silk Touch that only applies to Ores. Allows the Ore Processing chain to be utilized prior to actual Silk Touch being available. Has upgrades like Ore Processing machines and requires power.
+Basically a pickaxe that only mines stone and has Silk Touch that only applies to Ores. Allows the Ore Processing chain to be utilized prior to actual Silk Touch being available. Has upgrades like Ore Processing machines and requires power.
 
 Upgrade Parts
 ---
 **Drill Heads**
 ```
 PART                     EFFECT
-Hammer Drill Head        Can process Coal and Nether Quartz Ore
-Conical Drill Head       Can process Iron and Lapis Lazuli Ore
-Tri-Cone Drill Head      Can process Gold, Redstone, Diamond, and Emerald Ore
-Pressurized Drill Head   Can process Ancient Debris
+Basic Drill Head         Can mine rock, Coal, Nether Quartz, and Nether Gold Ore
+Tapered Drill Head       Can mine Copper, Iron, and Lapis Lazuli Ore
+Retractable Drill Head   Can mine Gold, Redstone, Diamond, and Emerald Ore
+Pneumatic Drill Head     Can mine Ancient Debris
+Tri-Cone Drill Head      None
 ```
 **Motors**
 ```
